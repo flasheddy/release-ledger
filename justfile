@@ -13,6 +13,17 @@ check: lock lint typecheck secrets test
 test *args:
     uv run --frozen --no-sync pytest {{ args }}
 
+# Fetch feeds and print a dry-run sync report
+[group("app")]
+preview:
+    uv run --frozen --no-sync release-ledger sync --dry-run
+
+# Sync feeds, then print the unacknowledged digest
+[group("app")]
+run:
+    uv run --frozen --no-sync release-ledger sync
+    uv run --frozen --no-sync release-ledger digest
+
 # Verify that uv.lock matches pyproject.toml without touching the environment
 [group("toolchain")]
 lock:
@@ -48,4 +59,5 @@ secrets:
 # Host-only markdown lint; intentionally excluded from `check` for CI parity
 [group("verify")]
 lint-md:
-    rumdl fmt --check README.md data_dictionary.md
+    rumdl check README.md data_dictionary.md docs/specs/release-ledger-v1.md
+    rumdl fmt --check README.md data_dictionary.md docs/specs/release-ledger-v1.md
