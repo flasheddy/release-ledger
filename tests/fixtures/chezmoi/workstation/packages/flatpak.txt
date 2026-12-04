@@ -1,0 +1,1 @@
+com.example.App # flatpak package tracked by the flatpak-app tool

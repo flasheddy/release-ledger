@@ -1,0 +1,2 @@
+cachy-update
+flatpak-app  # ignored by flatpak-* (tracked flatpak is com.example.App)

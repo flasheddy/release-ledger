@@ -1,0 +1,3 @@
+# Python toolchain (Hook 10: only column-1 comments are skipped)
+ruff
+ty

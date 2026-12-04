@@ -1,0 +1,1 @@
+old-pkg # retired package matched by the archive-keeper bootstrap tool

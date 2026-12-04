@@ -1,0 +1,5 @@
+# base packages
+uv          # bootstrap toolchain
+helix       # core editor
+ignored-lib # intentionally ignored
+cosmic-desktop # tracked cosmic-* beats ignore cosmic-desktop*

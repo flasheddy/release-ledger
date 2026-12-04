@@ -1,0 +1,3 @@
+# Rust toolchain
+cargo-binstall
+cargo-nextest
