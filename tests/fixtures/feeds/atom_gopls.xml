@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="utf-8"?>
+<feed xmlns="http://www.w3.org/2005/Atom">
+  <title>gopls</title>
+  <id>tag:github.com,2008:Repository/7</id>
+  <updated>2026-12-01T00:00:00Z</updated>
+  <entry>
+    <id>tag:github.com,2008:Repository/7/gopls%2Fv0.24.0</id>
+    <updated>2026-12-01T00:00:00Z</updated>
+    <link rel="alternate" type="text/html" href="https://github.com/golang/tools/releases/tag/gopls%2Fv0.24.0"/>
+    <title>gopls/v0.24.0</title>
+  </entry>
+  <entry>
+    <id>tag:github.com,2008:Repository/7/v0.53.0</id>
+    <updated>2026-12-01T00:00:00Z</updated>
+    <link rel="alternate" type="text/html" href="https://github.com/golang/tools/releases/tag/v0.53.0"/>
+    <title>v0.53.0</title>
+  </entry>
+  <entry>
+    <id>tag:github.com,2008:Repository/7/v0.54.0-pre</id>
+    <updated>2026-12-01T00:00:00Z</updated>
+    <link rel="alternate" type="text/html" href="https://github.com/golang/tools/releases/tag/v0.54.0-pre"/>
+    <title>v0.54.0-pre</title>
+  </entry>
+</feed>

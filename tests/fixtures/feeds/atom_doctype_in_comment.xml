@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- <!DOCTYPE feed> -->
+<feed xmlns="http://www.w3.org/2005/Atom">
+  <title>comment</title>
+  <id>tag:github.com,2008:Repository/26</id>
+  <updated>2026-12-01T00:00:00Z</updated>
+  <entry>
+    <id>tag:github.com,2008:Repository/26/v1.0.0</id>
+    <updated>2026-12-01T00:00:00Z</updated>
+    <link rel="alternate" type="text/html" href="https://github.com/o/r/releases/tag/v1.0.0"/>
+    <title>v1.0.0</title>
+  </entry>
+</feed>

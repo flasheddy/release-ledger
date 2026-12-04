@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="utf-8"?>
+<rss version="2.0">
+  <channel>
+    <title>Missing</title>
+    <link>https://example.com/</link>
+    <description>Missing fields</description>
+    <item>
+      <title>No link or guid</title>
+      <pubDate>Mon, 01 Dec 2026 22:25:48 GMT</pubDate>
+      <description>Notes</description>
+    </item>
+  </channel>
+</rss>

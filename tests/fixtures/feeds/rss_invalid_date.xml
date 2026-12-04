@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-8"?>
+<rss version="2.0">
+  <channel>
+    <title>Invalid date</title>
+    <link>https://example.com/</link>
+    <description>Invalid date</description>
+    <item>
+      <title>One</title>
+      <link>https://example.com/releases/1.0.0</link>
+      <pubDate>Mon, 32 Dec 2026 22:25:48 GMT</pubDate>
+      <description>Notes</description>
+    </item>
+  </channel>
+</rss>

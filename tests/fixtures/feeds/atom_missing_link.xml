@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<feed xmlns="http://www.w3.org/2005/Atom">
+  <title>missing link</title>
+  <id>tag:github.com,2008:Repository/19</id>
+  <updated>2026-12-01T00:00:00Z</updated>
+  <entry>
+    <id>tag:github.com,2008:Repository/19/v1.0.0</id>
+    <updated>2026-12-01T00:00:00Z</updated>
+    <title>v1.0.0</title>
+  </entry>
+</feed>

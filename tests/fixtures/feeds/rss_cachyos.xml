@@ -1,0 +1,29 @@
+<?xml version="1.0" encoding="utf-8"?>
+<rss version="2.0" xmlns:content="http://purl.org/rss/1.0/modules/content/">
+  <channel>
+    <title>CachyOS</title>
+    <link>https://cachyos.org/</link>
+    <description>Releases</description>
+    <item>
+      <title>CachyOS December Release</title>
+      <link>https://cachyos.org/blog/2026/december/</link>
+      <guid>tag:cachyos.org,2026:1</guid>
+      <pubDate>Mon, 01 Dec 2026 22:25:48 -0000</pubDate>
+      <description><![CDATA[<p>December notes</p>]]></description>
+    </item>
+    <item>
+      <title>Kernel update</title>
+      <link>https://cachyos.org/blog/2026/kernel/</link>
+      <guid>tag:cachyos.org,2026:2</guid>
+      <pubDate>Mon, 01 Dec 2026 22:25:48 GMT</pubDate>
+      <description><![CDATA[<p>Kernel notes</p>]]></description>
+    </item>
+    <item>
+      <title>CachyOS January Release</title>
+      <link>https://cachyos.org/blog/2026/january/</link>
+      <guid>tag:cachyos.org,2026:3</guid>
+      <pubDate>Tue, 02 Dec 2026 06:25:48 +0800</pubDate>
+      <description><![CDATA[<p>January notes</p>]]></description>
+    </item>
+  </channel>
+</rss>

@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="utf-8"?>
+<feed xmlns="http://www.w3.org/2005/Atom">
+  <title>duckdb</title>
+  <id>tag:github.com,2008:Repository/12</id>
+  <updated>2026-12-01T00:00:00Z</updated>
+  <entry>
+    <id>tag:github.com,2008:Repository/12/v1.5.4</id>
+    <updated>2026-11-30T10:00:00Z</updated>
+    <link rel="alternate" type="text/html" href="https://github.com/duckdb/duckdb/releases/tag/v1.5.4"/>
+    <title>v1.5.4</title>
+  </entry>
+  <entry>
+    <id>tag:github.com,2008:Repository/12/v1.4.5</id>
+    <updated>2026-12-02T10:00:00Z</updated>
+    <link rel="alternate" type="text/html" href="https://github.com/duckdb/duckdb/releases/tag/v1.4.5"/>
+    <title>v1.4.5</title>
+  </entry>
+  <entry>
+    <id>tag:github.com,2008:Repository/12/v1.5.3</id>
+    <updated>2026-12-01T10:00:00Z</updated>
+    <link rel="alternate" type="text/html" href="https://github.com/duckdb/duckdb/releases/tag/v1.5.3"/>
+    <title>v1.5.3</title>
+  </entry>
+</feed>

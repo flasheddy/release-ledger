@@ -1,0 +1,34 @@
+<?xml version="1.0" encoding="utf-8"?>
+<feed xmlns="http://www.w3.org/2005/Atom">
+  <title>short bodies</title>
+  <id>tag:github.com,2008:Repository/21</id>
+  <updated>2026-12-01T00:00:00Z</updated>
+  <entry>
+    <id>tag:github.com,2008:Repository/21/v1</id>
+    <updated>2026-12-01T00:00:00Z</updated>
+    <link rel="alternate" type="text/html" href="https://github.com/rust-lang/rustup/releases/tag/v1"/>
+    <title>v1</title>
+    <content type="html"/>
+  </entry>
+  <entry>
+    <id>tag:github.com,2008:Repository/21/v2</id>
+    <updated>2026-12-01T00:00:00Z</updated>
+    <link rel="alternate" type="text/html" href="https://github.com/rust-lang/rustup/releases/tag/v2"/>
+    <title>v2</title>
+    <content type="text">1.29.3</content>
+  </entry>
+  <entry>
+    <id>tag:github.com,2008:Repository/21/v3</id>
+    <updated>2026-12-01T00:00:00Z</updated>
+    <link rel="alternate" type="text/html" href="https://github.com/rust-lang/rustup/releases/tag/v3"/>
+    <title>v3</title>
+    <content type="text">v4.5.1</content>
+  </entry>
+  <entry>
+    <id>tag:github.com,2008:Repository/21/v4</id>
+    <updated>2026-12-01T00:00:00Z</updated>
+    <link rel="alternate" type="text/html" href="https://github.com/rust-lang/rustup/releases/tag/v4"/>
+    <title>v4</title>
+    <content type="html">&lt;p&gt;&lt;a href="/notes"&gt;notes&lt;/a&gt;&lt;/p&gt;</content>
+  </entry>
+</feed>

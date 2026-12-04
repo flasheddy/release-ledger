@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="utf-8"?>
+<feed xmlns="http://www.w3.org/2005/Atom">
+  <title>opencode</title>
+  <id>tag:github.com,2008:Repository/1</id>
+  <updated>2026-12-01T00:00:00Z</updated>
+  <entry>
+    <id>tag:github.com,2008:Repository/1/v1.2.3</id>
+    <updated>2026-12-01T00:00:00Z</updated>
+    <link rel="alternate" type="text/html" href="https://github.com/anomalyco/opencode/releases/tag/v1.2.3"/>
+    <title>v1.2.3</title>
+  </entry>
+  <entry>
+    <id>tag:github.com,2008:Repository/1/vscode-1.2.3</id>
+    <updated>2026-12-01T00:00:00Z</updated>
+    <link rel="alternate" type="text/html" href="https://github.com/anomalyco/opencode/releases/tag/vscode-1.2.3"/>
+    <title>vscode-1.2.3</title>
+  </entry>
+  <entry>
+    <id>tag:github.com,2008:Repository/1/process-daemon-0.3.0</id>
+    <updated>2026-12-01T00:00:00Z</updated>
+    <link rel="alternate" type="text/html" href="https://github.com/anomalyco/opencode/releases/tag/process-daemon-0.3.0"/>
+    <title>process-daemon-0.3.0</title>
+  </entry>
+</feed>

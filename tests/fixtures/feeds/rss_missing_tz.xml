@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-8"?>
+<rss version="2.0">
+  <channel>
+    <title>No timezone</title>
+    <link>https://example.com/</link>
+    <description>No timezone</description>
+    <item>
+      <title>One</title>
+      <link>https://example.com/releases/1.0.0</link>
+      <pubDate>Mon, 01 Dec 2026 22:25:48</pubDate>
+      <description>Notes</description>
+    </item>
+  </channel>
+</rss>

@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!ENTITY xxe "boom">
+<feed xmlns="http://www.w3.org/2005/Atom">
+  <title>entity</title>
+  <id>tag:github.com,2008:Repository/24</id>
+  <updated>2026-12-01T00:00:00Z</updated>
+</feed>

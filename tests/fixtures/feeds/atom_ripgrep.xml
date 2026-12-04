@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="utf-8"?>
+<feed xmlns="http://www.w3.org/2005/Atom">
+  <title>ripgrep</title>
+  <id>tag:github.com,2008:Repository/9</id>
+  <updated>2026-12-01T00:00:00Z</updated>
+  <entry>
+    <id>tag:github.com,2008:Repository/9/14.1.0</id>
+    <updated>2026-12-01T00:00:00Z</updated>
+    <link rel="alternate" type="text/html" href="https://github.com/BurntSushi/ripgrep/releases/tag/14.1.0"/>
+    <title>14.1.0</title>
+  </entry>
+  <entry>
+    <id>tag:github.com,2008:Repository/9/ignore-0.4.4</id>
+    <updated>2026-12-01T00:00:00Z</updated>
+    <link rel="alternate" type="text/html" href="https://github.com/BurntSushi/ripgrep/releases/tag/ignore-0.4.4"/>
+    <title>ignore-0.4.4</title>
+  </entry>
+  <entry>
+    <id>tag:github.com,2008:Repository/9/globset-0.4.9</id>
+    <updated>2026-12-01T00:00:00Z</updated>
+    <link rel="alternate" type="text/html" href="https://github.com/BurntSushi/ripgrep/releases/tag/globset-0.4.9"/>
+    <title>globset-0.4.9</title>
+  </entry>
+</feed>

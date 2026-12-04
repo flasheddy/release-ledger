@@ -1,0 +1,30 @@
+<?xml version="1.0" encoding="utf-8"?>
+<feed xmlns="http://www.w3.org/2005/Atom">
+  <title>typescript</title>
+  <id>tag:github.com,2008:Repository/8</id>
+  <updated>2026-12-01T00:00:00Z</updated>
+  <entry>
+    <id>tag:github.com,2008:Repository/8/vscode-typescript%2F5.9.3</id>
+    <updated>2026-12-01T00:00:00Z</updated>
+    <link rel="alternate" type="text/html" href="https://github.com/microsoft/TypeScript/releases/tag/vscode-typescript%2F5.9.3"/>
+    <title>vscode-typescript/5.9.3</title>
+  </entry>
+  <entry>
+    <id>tag:github.com,2008:Repository/8/v5.9.3-beta</id>
+    <updated>2026-12-01T00:00:00Z</updated>
+    <link rel="alternate" type="text/html" href="https://github.com/microsoft/TypeScript/releases/tag/v5.9.3-beta"/>
+    <title>v5.9.3-beta</title>
+  </entry>
+  <entry>
+    <id>tag:github.com,2008:Repository/8/v5.9.3-rc</id>
+    <updated>2026-12-01T00:00:00Z</updated>
+    <link rel="alternate" type="text/html" href="https://github.com/microsoft/TypeScript/releases/tag/v5.9.3-rc"/>
+    <title>v5.9.3-rc</title>
+  </entry>
+  <entry>
+    <id>tag:github.com,2008:Repository/8/v5.9.3</id>
+    <updated>2026-12-01T00:00:00Z</updated>
+    <link rel="alternate" type="text/html" href="https://github.com/microsoft/TypeScript/releases/tag/v5.9.3"/>
+    <title>v5.9.3</title>
+  </entry>
+</feed>

@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="utf-8"?>
+<rss version="2.0" xmlns:content="http://purl.org/rss/1.0/modules/content/">
+  <channel>
+    <title>Bodies</title>
+    <link>https://example.com/</link>
+    <description>Bodies</description>
+    <item>
+      <title>One</title>
+      <link>https://example.com/releases/1</link>
+      <pubDate>Mon, 01 Dec 2026 22:25:48 GMT</pubDate>
+      <content:encoded><![CDATA[<p>Encoded</p>]]></content:encoded>
+      <description><![CDATA[<p>Description</p>]]></description>
+    </item>
+    <item>
+      <title>Two</title>
+      <link>https://example.com/releases/2</link>
+      <pubDate>Mon, 01 Dec 2026 22:25:48 GMT</pubDate>
+      <description><![CDATA[<p>Description</p>]]></description>
+    </item>
+    <item>
+      <title>Three</title>
+      <link>https://example.com/releases/3</link>
+      <pubDate>Mon, 01 Dec 2026 22:25:48 GMT</pubDate>
+      <description></description>
+    </item>
+  </channel>
+</rss>

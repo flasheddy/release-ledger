@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="utf-8"?>
+<feed xmlns="http://www.w3.org/2005/Atom">
+  <title>duplicates</title>
+  <id>tag:github.com,2008:Repository/17</id>
+  <updated>2026-12-01T00:00:00Z</updated>
+  <entry>
+    <id>tag:github.com,2008:Repository/17/v9.0.0</id>
+    <updated>2026-12-01T00:00:00Z</updated>
+    <link rel="alternate" type="text/html" href="https://github.com/o/r/releases/tag/v9.0.0"/>
+    <title>First</title>
+  </entry>
+  <entry>
+    <id>tag:github.com,2008:Repository/17/v9.0.0</id>
+    <updated>2026-12-02T00:00:00Z</updated>
+    <link rel="alternate" type="text/html" href="https://github.com/o/r/releases/tag/v9.0.0"/>
+    <title>Second</title>
+  </entry>
+</feed>

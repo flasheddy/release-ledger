@@ -1,0 +1,32 @@
+<?xml version="1.0" encoding="utf-8"?>
+<rss version="2.0">
+  <channel>
+    <title>Generic</title>
+    <link>https://example.com/</link>
+    <description>Generic feed</description>
+    <item>
+      <title>One</title>
+      <link>https://example.com/releases/1.2.3</link>
+      <pubDate>Mon, 01 Dec 2026 22:25:48 GMT</pubDate>
+      <description>One notes</description>
+    </item>
+    <item>
+      <title>Two</title>
+      <link>https://example.com/releases/tag/v4.5.6</link>
+      <pubDate>Mon, 01 Dec 2026 22:25:48 GMT</pubDate>
+      <description>Two notes</description>
+    </item>
+    <item>
+      <title>Three</title>
+      <link>https://example.com/blog/post/</link>
+      <pubDate>Mon, 01 Dec 2026 22:25:48 GMT</pubDate>
+      <description>Three notes</description>
+    </item>
+    <item>
+      <title>Root Title</title>
+      <link>https://example.com</link>
+      <pubDate>Mon, 01 Dec 2026 22:25:48 GMT</pubDate>
+      <description>Root notes</description>
+    </item>
+  </channel>
+</rss>

@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="utf-8"?>
+<feed xmlns="http://www.w3.org/2005/Atom">
+  <title>typos</title>
+  <id>tag:github.com,2008:Repository/2</id>
+  <updated>2026-12-01T00:00:00Z</updated>
+  <entry>
+    <id>tag:github.com,2008:Repository/2/v1.2.3</id>
+    <updated>2026-12-01T00:00:00Z</updated>
+    <link rel="alternate" type="text/html" href="https://github.com/crate-ci/typos/releases/tag/v1.2.3"/>
+    <title>v1.2.3</title>
+  </entry>
+  <entry>
+    <id>tag:github.com,2008:Repository/2/varcon-v1.0.0</id>
+    <updated>2026-12-01T00:00:00Z</updated>
+    <link rel="alternate" type="text/html" href="https://github.com/crate-ci/typos/releases/tag/varcon-v1.0.0"/>
+    <title>varcon-v1.0.0</title>
+  </entry>
+  <entry>
+    <id>tag:github.com,2008:Repository/2/typos-dict-v0.1.0</id>
+    <updated>2026-12-01T00:00:00Z</updated>
+    <link rel="alternate" type="text/html" href="https://github.com/crate-ci/typos/releases/tag/typos-dict-v0.1.0"/>
+    <title>typos-dict-v0.1.0</title>
+  </entry>
+</feed>

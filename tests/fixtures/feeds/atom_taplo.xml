@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="utf-8"?>
+<feed xmlns="http://www.w3.org/2005/Atom">
+  <title>taplo</title>
+  <id>tag:github.com,2008:Repository/3</id>
+  <updated>2026-12-01T00:00:00Z</updated>
+  <entry>
+    <id>tag:github.com,2008:Repository/3/0.9.0</id>
+    <updated>2026-12-01T00:00:00Z</updated>
+    <link rel="alternate" type="text/html" href="https://github.com/tamasfe/taplo/releases/tag/0.9.0"/>
+    <title>0.9.0</title>
+  </entry>
+  <entry>
+    <id>tag:github.com,2008:Repository/3/release-taplo-0.9.0</id>
+    <updated>2026-12-01T00:00:00Z</updated>
+    <link rel="alternate" type="text/html" href="https://github.com/tamasfe/taplo/releases/tag/release-taplo-0.9.0"/>
+    <title>release-taplo-0.9.0</title>
+  </entry>
+</feed>
