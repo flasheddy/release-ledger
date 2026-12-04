@@ -1,12 +1,16 @@
 [project]
 name = "release-ledger"
 version = "0.1.0"
-description = "Standalone, reproducible Python package harness."
+description = "Deterministic offline release tracking CLI for curated upstream feeds."
 readme = "README.md"
 license = "MIT"
 license-files = ["LICENSE"]
 requires-python = ">=3.13"
-dependencies = []
+dependencies = [
+    "httpx>=0.28.0",
+    "pydantic>=2.10.0",
+    "selectolax>=0.3.28",
+]
 
 [project.scripts]
 release-ledger = "release_ledger.cli:main"

@@ -1,0 +1,525 @@
+[settings]
+output_dir = "out"
+state_db = "out/state.db"
+allowed_hosts = ["cachyos.org", "github.com"]
+user_agent = "release-ledger/0.1.0 (+https://github.com/anomalyco/release-ledger)"
+timeout_seconds = 20.0
+max_concurrency = 4
+min_interval_seconds = 0.5
+max_feed_bytes = 4194304
+max_redirects = 3
+
+[chezmoi]
+ignore = [
+    "*-language-server*",
+    "7zip",
+    "@astrojs/language-server",
+    "accountsservice",
+    "alsa-*",
+    "amd-ucode",
+    "awesome-terminal-fonts",
+    "base",
+    "base-devel",
+    "bat",
+    "bats*",
+    "bluez*",
+    "bpftune-git",
+    "btrfs-progs",
+    "cachyos-*",
+    "cantarell-fonts",
+    "cargo-binstall",
+    "cargo-update",
+    "catppuccin-cursors-mocha",
+    "chromium",
+    "com.remnote.RemNote",
+    "cpupower",
+    "cryptsetup",
+    "csvlens",
+    "delve",
+    "device-mapper",
+    "diffutils",
+    "dmidecode",
+    "dmraid",
+    "docker",
+    "docker-buildx",
+    "docker-compose",
+    "docker-desktop",
+    "dosfstools",
+    "duf",
+    "dust",
+    "e2fsprogs",
+    "efibootmgr",
+    "efitools",
+    "egl-wayland",
+    "ethtool",
+    "exfatprogs",
+    "eza",
+    "f2fs-tools",
+    "ffmpeg*",
+    "firefox",
+    "fish-lsp",
+    "Font*",
+    "fsarchiver",
+    "gdb",
+    "git",
+    "git-filter-repo",
+    "github.com/nametake/golangci-lint-langserver",
+    "github.com/nao1215/gup",
+    "github.com/sqls-server/sqls",
+    "glances",
+    "gnome-keyring",
+    "gobject-introspection",
+    "grim",
+    "gst-*",
+    "gvfs-gphoto2",
+    "gvfs-mtp",
+    "hdparm",
+    "hex-bin",
+    "hwdetect",
+    "hwinfo",
+    "hyperfine",
+    "inetutils",
+    "intel-ucode",
+    "inter-font",
+    "iptables",
+    "iptables-nft",
+    "iwd",
+    "jless",
+    "just-lsp",
+    "keyd",
+    "less",
+    "lib32-*",
+    "libdvdcss",
+    "libgsf",
+    "libopenraw",
+    "libva-*",
+    "linux-cachyos*",
+    "linux-firmware*",
+    "litecli",
+    "lldb",
+    "logrotate",
+    "lsb-release",
+    "lsscsi",
+    "lvm2",
+    "man-db",
+    "man-pages",
+    "markdown-oxide",
+    "mdadm",
+    "mesa*",
+    "mkinitcpio",
+    "modemmanager",
+    "mtools",
+    "mtpfs",
+    "networkmanager*",
+    "nfs-utils",
+    "noto-fonts*",
+    "nss-mdns",
+    "nvidia-*",
+    "opencl-nvidia",
+    "openssh",
+    "os-prober",
+    "pacman-contrib",
+    "pandoc-bin",
+    "pavucontrol",
+    "perf",
+    "perl",
+    "pipewire*",
+    "playerctl",
+    "plocate",
+    "poppler-glib",
+    "power-profiles-daemon",
+    "procs",
+    "pv",
+    "python",
+    "python-debugpy",
+    "rebuild-detector",
+    "reflector",
+    "resvg",
+    "rsync",
+    "sd",
+    "sddm",
+    "seahorse",
+    "sg3_utils",
+    "shellcheck-bin",
+    "shfmt",
+    "smartmontools",
+    "sof-firmware",
+    "solaar",
+    "sql-formatter",
+    "sudo",
+    "syncthing",
+    "sysfsutils",
+    "systemd*",
+    "thunderbird",
+    "tinyxxd",
+    "tldr",
+    "tokei",
+    "ttf-*",
+    "typos-lsp",
+    "ufw",
+    "ufw-extras",
+    "unzip",
+    "upower",
+    "usb_modeswitch",
+    "usbutils",
+    "vivid",
+    "vscode-langservers-extracted",
+    "vulkan-*",
+    "wget",
+    "wireplumber",
+    "wl-clipboard",
+    "woff2-font-*",
+    "wpa_supplicant",
+    "wtype",
+    "xdg-*",
+    "xf86-video-amdgpu",
+    "xfsprogs",
+    "xleak",
+    "zram-generator",
+]
+
+[[tools]]
+name = "cachyos"
+tier = "core"
+enabled = true
+feed_url = "https://cachyos.org/rss.xml"
+format = "rss"
+origin = "umbrella"
+include_title_regex = '(?i)\brelease(?:d)?\b'
+
+[[tools]]
+name = "cachy-update"
+tier = "secondary"
+enabled = true
+feed_url = "https://github.com/CachyOS/cachy-update/releases.atom"
+format = "atom"
+origin = "declared"
+chezmoi_packages = ["cachy-update"]
+
+[[tools]]
+name = "cosmic-epoch"
+tier = "core"
+enabled = true
+feed_url = "https://github.com/pop-os/cosmic-epoch/releases.atom"
+format = "atom"
+origin = "declared"
+chezmoi_packages = ["cosmic-*"]
+config_paths = ["dot_config/cosmic"]
+
+[[tools]]
+name = "helix"
+tier = "core"
+enabled = true
+feed_url = "https://github.com/helix-editor/helix/releases.atom"
+format = "atom"
+origin = "declared"
+chezmoi_packages = ["helix"]
+config_paths = ["dot_config/helix/config.toml", "dot_config/helix/languages.toml"]
+
+[[tools]]
+name = "fish"
+tier = "core"
+enabled = true
+feed_url = "https://github.com/fish-shell/fish-shell/releases.atom"
+format = "atom"
+origin = "transitive"
+config_paths = ["dot_config/fish/config.fish"]
+
+[[tools]]
+name = "starship"
+tier = "secondary"
+enabled = true
+feed_url = "https://github.com/starship/starship/releases.atom"
+format = "atom"
+origin = "declared"
+chezmoi_packages = ["starship"]
+config_paths = ["dot_config/starship.toml"]
+
+[[tools]]
+name = "git-delta"
+tier = "secondary"
+enabled = true
+feed_url = "https://github.com/dandavison/delta/releases.atom"
+format = "atom"
+origin = "declared"
+chezmoi_packages = ["git-delta"]
+config_paths = ["dot_config/git/config"]
+
+[[tools]]
+name = "rumdl"
+tier = "secondary"
+enabled = true
+feed_url = "https://github.com/rvben/rumdl/releases.atom"
+format = "atom"
+origin = "declared"
+include_tag_regex = '^v[0-9]+\.[0-9]+\.[0-9]+$'
+exclude_title_regex = '^chore:'
+chezmoi_packages = ["rumdl*"]
+
+[[tools]]
+name = "taplo"
+tier = "secondary"
+enabled = true
+feed_url = "https://github.com/tamasfe/taplo/releases.atom"
+format = "atom"
+origin = "declared"
+include_tag_regex = '^v?[0-9]+\.[0-9]+\.[0-9]+$'
+chezmoi_packages = ["taplo*"]
+
+[[tools]]
+name = "typos"
+tier = "secondary"
+enabled = true
+feed_url = "https://github.com/crate-ci/typos/releases.atom"
+format = "atom"
+origin = "declared"
+include_tag_regex = '^v[0-9]+\.[0-9]+\.[0-9]+$'
+chezmoi_packages = ["typos"]
+
+[[tools]]
+name = "just"
+tier = "core"
+enabled = true
+feed_url = "https://github.com/casey/just/releases.atom"
+format = "atom"
+origin = "declared"
+chezmoi_packages = ["just"]
+
+[[tools]]
+name = "chezmoi"
+tier = "core"
+enabled = true
+feed_url = "https://github.com/twpayne/chezmoi/releases.atom"
+format = "atom"
+origin = "declared"
+chezmoi_packages = ["chezmoi"]
+config_paths = [".chezmoi.toml.tmpl"]
+
+[[tools]]
+name = "opencode"
+tier = "core"
+enabled = true
+feed_url = "https://github.com/anomalyco/opencode/releases.atom"
+format = "atom"
+origin = "declared"
+include_tag_regex = '^v[0-9]+\.[0-9]+\.[0-9]+$'
+chezmoi_packages = ["opencode*"]
+config_paths = ["dot_config/opencode"]
+
+[[tools]]
+name = "uv"
+tier = "core"
+enabled = true
+feed_url = "https://github.com/astral-sh/uv/releases.atom"
+format = "atom"
+origin = "bootstrap"
+chezmoi_packages = ["uv"]
+
+[[tools]]
+name = "ruff"
+tier = "core"
+enabled = true
+feed_url = "https://github.com/astral-sh/ruff/releases.atom"
+format = "atom"
+origin = "declared"
+chezmoi_packages = ["ruff"]
+
+[[tools]]
+name = "ty"
+tier = "core"
+enabled = true
+feed_url = "https://github.com/astral-sh/ty/releases.atom"
+format = "atom"
+origin = "declared"
+chezmoi_packages = ["ty"]
+
+[[tools]]
+name = "basedpyright"
+tier = "secondary"
+enabled = true
+feed_url = "https://github.com/DetachHead/basedpyright/releases.atom"
+format = "atom"
+origin = "declared"
+chezmoi_packages = ["basedpyright"]
+
+[[tools]]
+name = "bun"
+tier = "core"
+enabled = true
+feed_url = "https://github.com/oven-sh/bun/releases.atom"
+format = "atom"
+origin = "bootstrap"
+include_tag_regex = '^bun-v[0-9]+\.[0-9]+(?:\.[0-9]+)?$'
+chezmoi_packages = ["bun*"]
+
+[[tools]]
+name = "rust"
+tier = "core"
+enabled = true
+feed_url = "https://github.com/rust-lang/rust/releases.atom"
+format = "atom"
+origin = "transitive"
+
+[[tools]]
+name = "rustup"
+tier = "secondary"
+enabled = true
+feed_url = "https://github.com/rust-lang/rustup/releases.atom"
+format = "atom"
+origin = "bootstrap"
+chezmoi_packages = ["rustup"]
+
+[[tools]]
+name = "go"
+tier = "core"
+enabled = true
+feed_url = "https://github.com/golang/go/releases.atom"
+format = "atom"
+origin = "declared"
+include_tag_regex = '^go[0-9]+\.[0-9]+(?:\.[0-9]+)?$'
+chezmoi_packages = ["go"]
+
+[[tools]]
+name = "duckdb"
+tier = "core"
+enabled = true
+feed_url = "https://github.com/duckdb/duckdb/releases.atom"
+format = "atom"
+origin = "declared"
+chezmoi_packages = ["duckdb"]
+
+[[tools]]
+name = "golangci-lint"
+tier = "secondary"
+enabled = true
+feed_url = "https://github.com/golangci/golangci-lint/releases.atom"
+format = "atom"
+origin = "declared"
+chezmoi_packages = ["golangci-lint"]
+
+[[tools]]
+name = "gopls"
+tier = "secondary"
+enabled = true
+feed_url = "https://github.com/golang/tools/releases.atom"
+format = "atom"
+origin = "declared"
+include_tag_regex = '^gopls/v[0-9]+\.[0-9]+\.[0-9]+$'
+chezmoi_packages = ["gopls"]
+
+[[tools]]
+name = "typescript"
+tier = "secondary"
+enabled = true
+feed_url = "https://github.com/microsoft/TypeScript/releases.atom"
+format = "atom"
+origin = "declared"
+include_tag_regex = '^v[0-9]+\.[0-9]+(?:\.[0-9]+)?$'
+chezmoi_packages = ["typescript"]
+
+[[tools]]
+name = "lazygit"
+tier = "secondary"
+enabled = true
+feed_url = "https://github.com/jesseduffield/lazygit/releases.atom"
+format = "atom"
+origin = "declared"
+chezmoi_packages = ["lazygit"]
+config_paths = ["dot_config/lazygit/config.yml"]
+
+[[tools]]
+name = "github-cli"
+tier = "secondary"
+enabled = true
+feed_url = "https://github.com/cli/cli/releases.atom"
+format = "atom"
+origin = "declared"
+chezmoi_packages = ["github-cli"]
+config_paths = ["dot_config/gh/config.yml"]
+
+[[tools]]
+name = "gitleaks"
+tier = "secondary"
+enabled = true
+feed_url = "https://github.com/gitleaks/gitleaks/releases.atom"
+format = "atom"
+origin = "declared"
+chezmoi_packages = ["gitleaks"]
+
+[[tools]]
+name = "ripgrep"
+tier = "secondary"
+enabled = true
+feed_url = "https://github.com/BurntSushi/ripgrep/releases.atom"
+format = "atom"
+origin = "declared"
+include_tag_regex = '^[0-9]+\.[0-9]+\.[0-9]+$'
+chezmoi_packages = ["ripgrep"]
+
+[[tools]]
+name = "fd"
+tier = "secondary"
+enabled = true
+feed_url = "https://github.com/sharkdp/fd/releases.atom"
+format = "atom"
+origin = "declared"
+chezmoi_packages = ["fd"]
+
+[[tools]]
+name = "zoxide"
+tier = "secondary"
+enabled = true
+feed_url = "https://github.com/ajeetdsouza/zoxide/releases.atom"
+format = "atom"
+origin = "declared"
+chezmoi_packages = ["zoxide"]
+
+[[tools]]
+name = "xh"
+tier = "secondary"
+enabled = true
+feed_url = "https://github.com/ducaale/xh/releases.atom"
+format = "atom"
+origin = "declared"
+chezmoi_packages = ["xh"]
+
+[[tools]]
+name = "btop"
+tier = "secondary"
+enabled = true
+feed_url = "https://github.com/aristocratos/btop/releases.atom"
+format = "atom"
+origin = "declared"
+chezmoi_packages = ["btop"]
+config_paths = ["dot_config/btop/btop.conf"]
+
+[[tools]]
+name = "clash-verge-rev"
+tier = "secondary"
+enabled = true
+feed_url = "https://github.com/clash-verge-rev/clash-verge-rev/releases.atom"
+format = "atom"
+origin = "declared"
+include_tag_regex = '^v[0-9]+\.[0-9]+\.[0-9]+$'
+exclude_tag_regex = '(?i)-(?:rc|alpha|beta)'
+chezmoi_packages = ["clash-verge-rev*"]
+
+[[tools]]
+name = "dockerfmt"
+tier = "secondary"
+enabled = true
+feed_url = "https://github.com/reteps/dockerfmt/releases.atom"
+format = "atom"
+origin = "declared"
+chezmoi_packages = ["github.com/reteps/dockerfmt*"]
+
+[[tools]]
+name = "paru"
+tier = "secondary"
+enabled = true
+feed_url = "https://github.com/Morganamilo/paru/releases.atom"
+format = "atom"
+origin = "bootstrap"
+include_tag_regex = '^v[0-9]+\.[0-9]+\.[0-9]+$'
+exclude_tag_regex = '(?i)-(?:rc|alpha|beta|rebuild)'
+chezmoi_packages = ["paru*"]
